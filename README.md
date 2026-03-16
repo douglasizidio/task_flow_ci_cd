@@ -1,6 +1,6 @@
 # Task Flow
 
-![CI](https://github.com/SEU_USUARIO/task_flow/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/douglasizidio/task_flow_ci_cd/actions/workflows/ci.yml/badge.svg)
 
 Gerenciador de tarefas simples em Python, desenvolvido como projeto base para demonstração de pipeline de Integração Contínua com GitHub Actions.
 
@@ -25,7 +25,7 @@ Funcionalidades:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/SEU_USUARIO/task_flow.git
+git clone https://github.com/douglasizidio/task_flow_ci_cd.git
 cd task_flow
 
 # (Opcional) Crie um ambiente virtual
