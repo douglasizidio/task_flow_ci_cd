@@ -1,0 +1,46 @@
+🚀 Trabalho Prático de Sistematização
+Integração e Entrega Contínuas com GitHub Actions
+
+🌐 Contextualização
+Em ambientes profissionais de desenvolvimento de software, o código não é avaliado apenas pelo que ele faz, mas pela forma como ele é integrado, testado e entregue de maneira contínua. A Integração Contínua estabelece um fluxo automático de validação, reduzindo erros humanos, antecipando falhas e promovendo qualidade desde as primeiras versões.
+
+Este trabalho propõe que você vivencie esse processo de forma prática, assumindo o papel de alguém responsável por estruturar um pipeline real, tomando decisões técnicas e refletindo sobre suas consequências.
+
+🎯 Objetivo Geral
+Planejar, implementar e validar um pipeline de Integração Contínua utilizando GitHub Actions, demonstrando compreensão técnica sobre automação, testes, organização de fluxo e impacto da CI no ciclo de vida do software.
+
+🧱 Descrição da Atividade
+Você deverá criar um repositório público no GitHub contendo um pequeno projeto de software e configurar um workflow no GitHub Actions capaz de validar automaticamente cada alteração no código.
+
+O projeto pode ser desenvolvido em Python, Node.js, Java ou tecnologia equivalente, desde que exista uma etapa clara de verificação automatizada integrada ao pipeline.
+
+⚙️ Requisitos Técnicos do Pipeline
+Repositório GitHub público com projeto funcional
+Workflow configurado na pasta .github/workflows
+Execução automática em push e pull request
+Checkout do código e configuração do ambiente
+Instalação de dependências
+Execução de testes ou verificação automatizada
+Registro visível de sucesso ou falha do pipeline
+
+🧠 Reflexão Técnica Obrigatória
+No README do repositório, inclua uma seção dedicada à reflexão técnica abordando:
+
+Decisões técnicas mais relevantes na construção do pipeline
+Impactos da ausência de testes automatizados
+Possibilidades reais de evolução para Entrega Contínua
+Riscos técnicos mitigados pela Integração Contínua
+
+📊 Barema de Pontuação
+Pipeline funcional | Execução correta e automática no GitHub Actions | 35%
+Estrutura técnica | Organização lógica e clareza do workflow | 20%
+Projeto e testes | Projeto funcional com testes integrados | 20%
+Documentação | Qualidade do README e explicações | 15%
+Reflexão técnica | Análise crítica e maturidade conceitual | 10%
+Total |	100%
+
+Este trabalho representa sua transição do entendimento conceitual para a prática profissional em Integração Contínua. Construa seu pipeline com atenção às decisões técnicas e pense como alguém que entrega software em ambientes reais.
+
+Publique o link do repositório em um PDF e envie no campo da Sistematização e verifique se o pipeline está executando corretamente
+
+Prof. Romes Heriberto
