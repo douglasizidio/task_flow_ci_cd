@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
 
 class TaskManager:
@@ -13,7 +13,7 @@ class TaskManager:
             "title": title,
             "description": description,
             "completed": False,
-            "created_at": datetime.utcnow().isoformat(),
+            "created_at": datetime.now(timezone.utc).isoformat(),
         }
         self._next_id += 1
         return self._tasks[task_id]
